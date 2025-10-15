@@ -10,13 +10,13 @@ app = Flask(__name__)
 
 # 
 cloudinary.config(
-    cloud_name=os.getenv("CLOUDINARY_CLOUD_NAME", "dkiggmmuk"),
-    api_key=os.getenv("CLOUDINARY_API_KEY", "218587589726551"),
-    api_secret=os.getenv("CLOUDINARY_API_SECRET", "dAU_fPF6d0mm5d14_-1u-vqBptA")
+    cloud_name=os.getenv("CLOUDINARY_CLOUD_NAME", "deulog9xq"),
+    api_key=os.getenv("CLOUDINARY_API_KEY", "642935118258991"),
+    api_secret=os.getenv("CLOUDINARY_API_SECRET", "vBkbs7CT3diLcoU3Q_a6gOQSK-E")
 )
 
-CHANNEL_ACCESS_TOKEN = os.getenv("LINE_CHANNEL_ACCESS_TOKEN", "Ag0RQgh92gLb0shB4NSncDyUol/HUIvDThofPFaK9gNpx1qbk2c2st56W12s1rXS2Fh/7XZLGmR+JDO6rZccgjGlwHfiJqJiTPLowA94sNVAoqwMhJWyjPjIEj8uj7PHUA4O5i7KhI/IAkhyaWzF5AdB04t89/1O/w1cDnyilFU=")
-USER_ID = os.getenv("LINE_USER_ID", "Uf51ffd305ce026921198cca620f8b554")
+CHANNEL_ACCESS_TOKEN = os.getenv("LINE_CHANNEL_ACCESS_TOKEN", "0c/kUb5ffGuzePcE1Xg+I2kiFlFnq37l+59Y6Vm3qDGgOVWDa11cyxMETry0Nw7VUkmqJ5ePM5k5TLhyjrknUZM39lE3f+1FT66KR8zpZPb83d8ugiP51uHuCIDqoX24SPKTL1e9rgG0gmcvxGyF/QdB04t89/1O/w1cDnyilFU=")
+USER_ID = os.getenv("LINE_USER_ID", "U3800cece11345220a1c829b3b2731d74")
 
 @app.route('/')
 def home():
@@ -96,6 +96,7 @@ def push_message():
         # 將完整錯誤顯示於 logs
         print("ERROR in /push:", repr(e))
         return jsonify({"ok": False, "error": str(e)}), 500
+
 
 
 
